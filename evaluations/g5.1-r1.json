@@ -1,0 +1,921 @@
+{
+  "version": "G5.1-R1",
+  "samples": [
+    {
+      "sample_id": "f01-clean",
+      "family": "f01",
+      "parent": null,
+      "partition": "development",
+      "category": "clean",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Test Kite",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "1460.00",
+        "original_amount_text": "1,460.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00010003",
+        "transaction_date": "2025-01-11",
+        "transaction_time": null,
+        "original_datetime_text": "2025-01-11",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "1,460.00 MMK",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "9c80c0b02a57f1124e6cf9e064a4c10854baa21479d138ebd4889d967d40a516",
+      "original_sha256": "9c80c0b02a57f1124e6cf9e064a4c10854baa21479d138ebd4889d967d40a516"
+    },
+    {
+      "sample_id": "f01-modified",
+      "family": "f01",
+      "parent": "f01-clean",
+      "partition": "development",
+      "category": "modified",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "amount_patch",
+      "transaction": {
+        "provider_name": "Test Kite",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "1860.00",
+        "original_amount_text": "1,860.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00010003",
+        "transaction_date": "2025-01-11",
+        "transaction_time": null,
+        "original_datetime_text": "2025-01-11",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "1,860.00 MMK",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "5889b1427d63769b2dcbe8a2b34c77d2e64e39cfc79eb92a9b65804f67296c39",
+      "original_sha256": "9c80c0b02a57f1124e6cf9e064a4c10854baa21479d138ebd4889d967d40a516"
+    },
+    {
+      "sample_id": "f01-low_quality",
+      "family": "f01",
+      "parent": "f01-clean",
+      "partition": "development",
+      "category": "low_quality",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "downsampled_blurred",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Test Kite",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "1460.00",
+        "original_amount_text": "1,460.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00010003",
+        "transaction_date": "2025-01-11",
+        "transaction_time": null,
+        "original_datetime_text": "2025-01-11",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "1,460.00 MMK",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Source values retained. Human readability ungraded."
+      ],
+      "sha256": "79be476812015db0342fbd3f8026cc01f7b9d402f38c9afea1035968af216539",
+      "original_sha256": "9c80c0b02a57f1124e6cf9e064a4c10854baa21479d138ebd4889d967d40a516"
+    },
+    {
+      "sample_id": "f02-clean",
+      "family": "f02",
+      "parent": null,
+      "partition": "development",
+      "category": "clean",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Mock Lilac",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "3825.00",
+        "original_amount_text": "3,825.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00020003",
+        "transaction_date": null,
+        "transaction_time": null,
+        "original_datetime_text": null,
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_date",
+        "transaction_time",
+        "original_datetime_text",
+        "fee"
+      ],
+      "amount_line": "MMK 3,825.00",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "d41cfafb66809859ccab91588d9f997b3a23af771cd09af3ea03928b12f7aeee",
+      "original_sha256": "d41cfafb66809859ccab91588d9f997b3a23af771cd09af3ea03928b12f7aeee"
+    },
+    {
+      "sample_id": "f02-modified",
+      "family": "f02",
+      "parent": "f02-clean",
+      "partition": "development",
+      "category": "modified",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "reference_patch",
+      "transaction": {
+        "provider_name": "Mock Lilac",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "3825.00",
+        "original_amount_text": "3,825.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00020008",
+        "transaction_date": null,
+        "transaction_time": null,
+        "original_datetime_text": null,
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_date",
+        "transaction_time",
+        "original_datetime_text",
+        "fee"
+      ],
+      "amount_line": "MMK 3,825.00",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "84e622be3a11927d9092c51350ee5cfcd4cda08b2368f02006daf4a0dd37dae3",
+      "original_sha256": "d41cfafb66809859ccab91588d9f997b3a23af771cd09af3ea03928b12f7aeee"
+    },
+    {
+      "sample_id": "f03-clean",
+      "family": "f03",
+      "parent": null,
+      "partition": "held_out",
+      "category": "clean",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Demo Finch",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "21400.00",
+        "original_amount_text": "21,400.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00030003",
+        "transaction_date": "2032-03-13",
+        "transaction_time": null,
+        "original_datetime_text": "2032-03-13",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "MMK 21,400.00",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "b51f51a7afc2ecf06fa3a68f6655b9704c9149a81fc1b5624716616e400650e6",
+      "original_sha256": "b51f51a7afc2ecf06fa3a68f6655b9704c9149a81fc1b5624716616e400650e6"
+    },
+    {
+      "sample_id": "f03-modified",
+      "family": "f03",
+      "parent": "f03-clean",
+      "partition": "held_out",
+      "category": "modified",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "amount_patch",
+      "transaction": {
+        "provider_name": "Demo Finch",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "21800.00",
+        "original_amount_text": "21,800.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00030003",
+        "transaction_date": "2032-03-13",
+        "transaction_time": null,
+        "original_datetime_text": "2032-03-13",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "MMK 21,800.00",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "393680508b14be86b414d55a6e0afe6029c2ceb5a42ec9e1f9a2ee6a3acfacd3",
+      "original_sha256": "b51f51a7afc2ecf06fa3a68f6655b9704c9149a81fc1b5624716616e400650e6"
+    },
+    {
+      "sample_id": "f03-low_quality",
+      "family": "f03",
+      "parent": "f03-clean",
+      "partition": "held_out",
+      "category": "low_quality",
+      "language": "en",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "downsampled_blurred",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Demo Finch",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "21400.00",
+        "original_amount_text": "21,400.00",
+        "currency": "MMK",
+        "original_currency_text": "MMK",
+        "transaction_reference": "00030003",
+        "transaction_date": "2032-03-13",
+        "transaction_time": null,
+        "original_datetime_text": "2032-03-13",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "MMK 21,400.00",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Source values retained. Human readability ungraded."
+      ],
+      "sha256": "5c4ae4a1f25b311ac602a7bd2806de05465ae9689b9934c6d4fab7dbaea953b5",
+      "original_sha256": "b51f51a7afc2ecf06fa3a68f6655b9704c9149a81fc1b5624716616e400650e6"
+    },
+    {
+      "sample_id": "f04-clean",
+      "family": "f04",
+      "parent": null,
+      "partition": "development",
+      "category": "clean",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "နမူနာ ငွေလွှဲဝန်ဆောင်မှု (က)",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "5090",
+        "original_amount_text": "၅၀၉၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00040003",
+        "transaction_date": "2025-04-14",
+        "transaction_time": null,
+        "original_datetime_text": "2025-04-14",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၅၀၉၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "00d69d05365897d72c8c50eccef6ccf207031b0511f9d401a482f5393e92ab44",
+      "original_sha256": "00d69d05365897d72c8c50eccef6ccf207031b0511f9d401a482f5393e92ab44"
+    },
+    {
+      "sample_id": "f04-modified",
+      "family": "f04",
+      "parent": "f04-clean",
+      "partition": "development",
+      "category": "modified",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "reference_patch",
+      "transaction": {
+        "provider_name": "နမူနာ ငွေလွှဲဝန်ဆောင်မှု (က)",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "5090",
+        "original_amount_text": "၅၀၉၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00040008",
+        "transaction_date": "2025-04-14",
+        "transaction_time": null,
+        "original_datetime_text": "2025-04-14",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၅၀၉၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "aa18fee11231aecc22140ea14c33bfcb22f3e38b03ddbb2c38d46e7ed3bf1814",
+      "original_sha256": "00d69d05365897d72c8c50eccef6ccf207031b0511f9d401a482f5393e92ab44"
+    },
+    {
+      "sample_id": "f04-low_quality",
+      "family": "f04",
+      "parent": "f04-clean",
+      "partition": "development",
+      "category": "low_quality",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "downsampled_blurred",
+      "modification": null,
+      "transaction": {
+        "provider_name": "နမူနာ ငွေလွှဲဝန်ဆောင်မှု (က)",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "5090",
+        "original_amount_text": "၅၀၉၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00040003",
+        "transaction_date": "2025-04-14",
+        "transaction_time": null,
+        "original_datetime_text": "2025-04-14",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၅၀၉၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review.",
+        "Source values retained. Human readability ungraded."
+      ],
+      "sha256": "6dc7bb13c5fd4415c01b2732a22c7ecd72a92b2e3f2c187024395614a4e47100",
+      "original_sha256": "00d69d05365897d72c8c50eccef6ccf207031b0511f9d401a482f5393e92ab44"
+    },
+    {
+      "sample_id": "f05-clean",
+      "family": "f05",
+      "parent": null,
+      "partition": "development",
+      "category": "clean",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "နမူနာ ငွေလွှဲဝန်ဆောင်မှု (ခ)",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "6975.00",
+        "original_amount_text": "6,975.00",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00050003",
+        "transaction_date": "2025-05-15",
+        "transaction_time": null,
+        "original_datetime_text": "2025-05-15",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "6,975.00 ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "d68bb0d19b0d8f76ff5fffb5c90b8d71e5058e6f3a3d1df76a99e6a77c1098e9",
+      "original_sha256": "d68bb0d19b0d8f76ff5fffb5c90b8d71e5058e6f3a3d1df76a99e6a77c1098e9"
+    },
+    {
+      "sample_id": "f05-modified",
+      "family": "f05",
+      "parent": "f05-clean",
+      "partition": "development",
+      "category": "modified",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "amount_patch",
+      "transaction": {
+        "provider_name": "နမူနာ ငွေလွှဲဝန်ဆောင်မှု (ခ)",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "7375.00",
+        "original_amount_text": "7,375.00",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00050003",
+        "transaction_date": "2025-05-15",
+        "transaction_time": null,
+        "original_datetime_text": "2025-05-15",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "7,375.00 ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "d370ff38378fed41063676785879060a49897c8538c182365e71fc24ca13433e",
+      "original_sha256": "d68bb0d19b0d8f76ff5fffb5c90b8d71e5058e6f3a3d1df76a99e6a77c1098e9"
+    },
+    {
+      "sample_id": "f06-clean",
+      "family": "f06",
+      "parent": null,
+      "partition": "held_out",
+      "category": "clean",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "စမ်းသပ်ပန်း",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "8230",
+        "original_amount_text": "၈၂၃၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00060003",
+        "transaction_date": "2032-06-16",
+        "transaction_time": null,
+        "original_datetime_text": "2032-06-16",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၈၂၃၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "aa36df9330ce575752ef449c3e269a4d4e4b2f78992dda849a2a6b9ca439c40e",
+      "original_sha256": "aa36df9330ce575752ef449c3e269a4d4e4b2f78992dda849a2a6b9ca439c40e"
+    },
+    {
+      "sample_id": "f06-modified",
+      "family": "f06",
+      "parent": "f06-clean",
+      "partition": "held_out",
+      "category": "modified",
+      "language": "my",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "reference_patch",
+      "transaction": {
+        "provider_name": "စမ်းသပ်ပန်း",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "8230",
+        "original_amount_text": "၈၂၃၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00060008",
+        "transaction_date": "2032-06-16",
+        "transaction_time": null,
+        "original_datetime_text": "2032-06-16",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၈၂၃၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "b84d59d9376ec9d658d3a018de855c2ecd589035ae35b629dda494c611ff6308",
+      "original_sha256": "aa36df9330ce575752ef449c3e269a4d4e4b2f78992dda849a2a6b9ca439c40e"
+    },
+    {
+      "sample_id": "f07-clean",
+      "family": "f07",
+      "parent": null,
+      "partition": "development",
+      "category": "clean",
+      "language": "mixed",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Test Pebble",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "3170.00",
+        "original_amount_text": "3,170.00",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": null,
+        "transaction_date": "2025-07-17",
+        "transaction_time": null,
+        "original_datetime_text": "2025-07-17",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_reference",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "3,170.00 ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "62e37ddf237fc96afaee7e59fc73c9cdbd8439bc5c2efceea041142dba732fde",
+      "original_sha256": "62e37ddf237fc96afaee7e59fc73c9cdbd8439bc5c2efceea041142dba732fde"
+    },
+    {
+      "sample_id": "f07-modified",
+      "family": "f07",
+      "parent": "f07-clean",
+      "partition": "development",
+      "category": "modified",
+      "language": "mixed",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "amount_patch",
+      "transaction": {
+        "provider_name": "Test Pebble",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "3570.00",
+        "original_amount_text": "3,570.00",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": null,
+        "transaction_date": "2025-07-17",
+        "transaction_time": null,
+        "original_datetime_text": "2025-07-17",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_reference",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "3,570.00 ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "7fe5f1d1deba91f03b1b5a99d9ec30ba8f097e4bfc96ca8e5e6dd232db7e04e2",
+      "original_sha256": "62e37ddf237fc96afaee7e59fc73c9cdbd8439bc5c2efceea041142dba732fde"
+    },
+    {
+      "sample_id": "f08-clean",
+      "family": "f08",
+      "parent": null,
+      "partition": "held_out",
+      "category": "clean",
+      "language": "mixed",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Demo Clover",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "9250",
+        "original_amount_text": "၉၂၅၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00080003",
+        "transaction_date": "2032-08-18",
+        "transaction_time": null,
+        "original_datetime_text": "2032-08-18",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၉၂၅၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "c8a398d1117f8dab7423260ca3673ac8953c9839e67866280d605fe7433d6b67",
+      "original_sha256": "c8a398d1117f8dab7423260ca3673ac8953c9839e67866280d605fe7433d6b67"
+    },
+    {
+      "sample_id": "f08-modified",
+      "family": "f08",
+      "parent": "f08-clean",
+      "partition": "held_out",
+      "category": "modified",
+      "language": "mixed",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": "reference_patch",
+      "transaction": {
+        "provider_name": "Demo Clover",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "9250",
+        "original_amount_text": "၉၂၅၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00080008",
+        "transaction_date": "2032-08-18",
+        "transaction_time": null,
+        "original_datetime_text": "2032-08-18",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၉၂၅၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "60cbee2fc1b5d302865ad7f00a4902866fede99feed6d99ff0b3aa197e77e114",
+      "original_sha256": "c8a398d1117f8dab7423260ca3673ac8953c9839e67866280d605fe7433d6b67"
+    },
+    {
+      "sample_id": "f08-low_quality",
+      "family": "f08",
+      "parent": "f08-clean",
+      "partition": "held_out",
+      "category": "low_quality",
+      "language": "mixed",
+      "document_type": "PAYMENT_RECEIPT",
+      "provenance": "programmatic",
+      "quality": "downsampled_blurred",
+      "modification": null,
+      "transaction": {
+        "provider_name": "Demo Clover",
+        "sender_name": null,
+        "recipient_name": null,
+        "amount": "9250",
+        "original_amount_text": "၉၂၅၀",
+        "currency": "MMK",
+        "original_currency_text": "ကျပ်",
+        "transaction_reference": "00080003",
+        "transaction_date": "2032-08-18",
+        "transaction_time": null,
+        "original_datetime_text": "2032-08-18",
+        "fee": null
+      },
+      "missing_fields": [
+        "sender_name",
+        "recipient_name",
+        "transaction_time",
+        "fee"
+      ],
+      "amount_line": "၉၂၅၀ ကျပ်",
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review.",
+        "Source values retained. Human readability ungraded."
+      ],
+      "sha256": "7f4f9e84be375f9db1882e668e36d79dd091eb9efb373ed173df86fabb550e65",
+      "original_sha256": "c8a398d1117f8dab7423260ca3673ac8953c9839e67866280d605fe7433d6b67"
+    },
+    {
+      "sample_id": "f09-non_receipt",
+      "family": "f09",
+      "parent": null,
+      "partition": "development",
+      "category": "non_receipt",
+      "language": "en",
+      "document_type": "OTHER_DOCUMENT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": null,
+      "missing_fields": [
+        "provider_name",
+        "sender_name",
+        "recipient_name",
+        "amount",
+        "original_amount_text",
+        "currency",
+        "original_currency_text",
+        "transaction_reference",
+        "transaction_date",
+        "transaction_time",
+        "original_datetime_text",
+        "fee"
+      ],
+      "amount_line": null,
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "7c6d3dbd4afe2deed6dd8507e2f6210150b7ad3c543e80c2fe1c8466baf19495",
+      "original_sha256": "7c6d3dbd4afe2deed6dd8507e2f6210150b7ad3c543e80c2fe1c8466baf19495"
+    },
+    {
+      "sample_id": "f10-non_receipt",
+      "family": "f10",
+      "parent": null,
+      "partition": "held_out",
+      "category": "non_receipt",
+      "language": "en",
+      "document_type": "OTHER_DOCUMENT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": null,
+      "missing_fields": [
+        "provider_name",
+        "sender_name",
+        "recipient_name",
+        "amount",
+        "original_amount_text",
+        "currency",
+        "original_currency_text",
+        "transaction_reference",
+        "transaction_date",
+        "transaction_time",
+        "original_datetime_text",
+        "fee"
+      ],
+      "amount_line": null,
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label."
+      ],
+      "sha256": "a50e0f8109cc1a0bc68594997e151977546795c96ab9b7e2d6e6e4bd5b19f412",
+      "original_sha256": "a50e0f8109cc1a0bc68594997e151977546795c96ab9b7e2d6e6e4bd5b19f412"
+    },
+    {
+      "sample_id": "f11-non_receipt",
+      "family": "f11",
+      "parent": null,
+      "partition": "development",
+      "category": "non_receipt",
+      "language": "my",
+      "document_type": "OTHER_DOCUMENT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": null,
+      "missing_fields": [
+        "provider_name",
+        "sender_name",
+        "recipient_name",
+        "amount",
+        "original_amount_text",
+        "currency",
+        "original_currency_text",
+        "transaction_reference",
+        "transaction_date",
+        "transaction_time",
+        "original_datetime_text",
+        "fee"
+      ],
+      "amount_line": null,
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "29c43a965c8aa3730a18b9ba6874d5552442343fde71f9141e2beb729cf5c62a",
+      "original_sha256": "29c43a965c8aa3730a18b9ba6874d5552442343fde71f9141e2beb729cf5c62a"
+    },
+    {
+      "sample_id": "f12-non_receipt",
+      "family": "f12",
+      "parent": null,
+      "partition": "held_out",
+      "category": "non_receipt",
+      "language": "my",
+      "document_type": "OTHER_DOCUMENT",
+      "provenance": "programmatic",
+      "quality": "clear",
+      "modification": null,
+      "transaction": null,
+      "missing_fields": [
+        "provider_name",
+        "sender_name",
+        "recipient_name",
+        "amount",
+        "original_amount_text",
+        "currency",
+        "original_currency_text",
+        "transaction_reference",
+        "transaction_date",
+        "transaction_time",
+        "original_datetime_text",
+        "fee"
+      ],
+      "amount_line": null,
+      "limitations": [
+        "Synthetic layout only. No authenticity or settlement label.",
+        "Myanmar language and shaping require human review."
+      ],
+      "sha256": "797af37cc55a97e395351bedf66a5acdd46c0484927bc027c6260f9e871f8278",
+      "original_sha256": "797af37cc55a97e395351bedf66a5acdd46c0484927bc027c6260f9e871f8278"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+# ---------------------------------------------------------------------------
+# Secrets and environment-specific configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.secrets*
+secrets.toml
+secrets.yaml
+secrets.yml
+secrets.json
+secrets.ini
+*.secrets.toml
+*.pem
+*.key
+*.p12
+secrets/
+credentials*.json
+service-account*.json
+
+# ---------------------------------------------------------------------------
+# Python environment, bytecode and tool caches
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+
+# Coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.whl
+
+# ---------------------------------------------------------------------------
+# Operating system / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# Financial documents and sensitive data — never commit
+# ---------------------------------------------------------------------------
+# NOTE: ignore rules only affect untracked files. They do not protect files that
+# are already tracked or that are added with `git add -f`.
+
+# Receipt-like images and PDFs are ignored EVERYWHERE by default (character
+# classes make the match case-insensitive even when core.ignorecase=false).
+# To commit an approved, non-sensitive asset (e.g. a diagram or a synthetic
+# fixture), add a narrowly scoped exception for that exact file, reviewed in
+# the same commit, e.g.:   !docs/assets/architecture-diagram.png
+# Never add directory-wide or extension-wide exceptions.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][dD][fF]
+*.[hH][eE][iI][cC]
+*.[wW][eE][bB][pP]
+
+# Local receipt uploads and temporary document files
+uploads/
+receipts/
+tmp/
+*.tmp
+
+# Private evaluation datasets and sensitive evaluation outputs.
+# Allow only the plan and the reviewed synthetic G5.1 ground truth.
+evaluations/*
+!evaluations/README.md
+!evaluations/g5.1.json
+!evaluations/g5.1-r1.json
+
+# Pinned G5.11 model weights and trust list, fetched by tools/origin_artifacts.py
+/models/
+
+# Local log files (including rotated logs such as app.log.1)
+logs/
+*.log
+*.log.*
+nohup.out
+
+# G2.1-R reviewed synthetic fixture only (digest pinned by the experiment).
+!tests/fixtures/gemini_test_only.png

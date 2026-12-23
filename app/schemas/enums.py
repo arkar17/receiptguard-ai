@@ -1,0 +1,124 @@
+"""Stable wire values. JPG and JPEG share JPEG regardless of filename."""
+
+from enum import StrEnum
+
+
+class DocumentFormat(StrEnum):
+    PNG = "PNG"
+    JPEG = "JPEG"
+    PDF = "PDF"
+
+
+class DocumentType(StrEnum):
+    PAYMENT_RECEIPT = "PAYMENT_RECEIPT"
+    OTHER_DOCUMENT = "OTHER_DOCUMENT"
+    UNKNOWN = "UNKNOWN"
+
+
+class ReceiptLanguage(StrEnum):
+    BURMESE = "BURMESE"
+    ENGLISH = "ENGLISH"
+    OTHER = "OTHER"
+    UNKNOWN = "UNKNOWN"
+
+
+class AssessmentStatus(StrEnum):
+    NO_OBVIOUS_ANOMALIES = "NO_OBVIOUS_ANOMALIES"
+    SUSPICIOUS = "SUSPICIOUS"
+    INCONCLUSIVE = "INCONCLUSIVE"
+
+
+class ObservationSeverity(StrEnum):
+    INFORMATIONAL = "INFORMATIONAL"
+    LOW = "LOW"
+    MEDIUM = "MEDIUM"
+    HIGH = "HIGH"
+
+
+class EvidenceSource(StrEnum):
+    AI_VISUAL_OBSERVATION = "AI_VISUAL_OBSERVATION"
+    AI_EXTRACTED_CONTENT = "AI_EXTRACTED_CONTENT"
+    LOCAL_FILE_METADATA = "LOCAL_FILE_METADATA"
+    DETERMINISTIC_RULE = "DETERMINISTIC_RULE"
+
+
+class ObservationCategory(StrEnum):
+    VISUAL_INCONSISTENCY = "VISUAL_INCONSISTENCY"
+    TEXT_INCONSISTENCY = "TEXT_INCONSISTENCY"
+    MISSING_INFORMATION = "MISSING_INFORMATION"
+    UNREADABLE_INFORMATION = "UNREADABLE_INFORMATION"
+    DOCUMENT_QUALITY = "DOCUMENT_QUALITY"
+    OTHER = "OTHER"
+
+
+class DocumentQuality(StrEnum):
+    READABLE = "READABLE"
+    PARTIALLY_READABLE = "PARTIALLY_READABLE"
+    UNREADABLE = "UNREADABLE"
+    UNKNOWN = "UNKNOWN"
+
+
+class ObservationIndicator(StrEnum):
+    """Extraction-v2 typing of one observation. Absent in extraction-v1."""
+
+    EDIT_ARTIFACT = "EDIT_ARTIFACT"
+    CONTENT_CONFLICT = "CONTENT_CONFLICT"
+    FORMATTING_VARIATION = "FORMATTING_VARIATION"
+    MISSING_FIELD = "MISSING_FIELD"
+    IMAGE_QUALITY = "IMAGE_QUALITY"
+    OTHER_NOTE = "OTHER_NOTE"
+
+
+class DecisionReason(StrEnum):
+    """Closed rule outcomes. Presentation maps each code to fixed bilingual text."""
+
+    NOT_A_RECEIPT = "NOT_A_RECEIPT"
+    NOT_FULLY_READABLE = "NOT_FULLY_READABLE"
+    REQUIRED_FIELDS_MISSING = "REQUIRED_FIELDS_MISSING"
+    PROVIDER_LIMITATIONS = "PROVIDER_LIMITATIONS"
+    OBSERVATIONS_OMITTED = "OBSERVATIONS_OMITTED"
+    PAGE_CONFLICT = "PAGE_CONFLICT"
+    UNCLASSIFIED_CONCERN = "UNCLASSIFIED_CONCERN"
+    SUSPICIOUS_INDICATOR = "SUSPICIOUS_INDICATOR"
+    WEAK_INDICATOR = "WEAK_INDICATOR"
+    SEVERITY_CONFLICT = "SEVERITY_CONFLICT"
+    EXTRACTION_CONFLICT = "EXTRACTION_CONFLICT"
+    NO_OBSERVATIONS = "NO_OBSERVATIONS"
+    BENIGN_NOTES_ONLY = "BENIGN_NOTES_ONLY"
+    # G5.6-v3 evidence-sufficiency gates. Never produce SUSPICIOUS.
+    LOCAL_QUALITY_INSUFFICIENT = "LOCAL_QUALITY_INSUFFICIENT"
+    MATERIAL_FIELDS_MISSING = "MATERIAL_FIELDS_MISSING"
+    # G5.10-v4 only. Can abstain, never suspect.
+    DATE_UNCERTAIN = "DATE_UNCERTAIN"
+
+
+class AmountCheck(StrEnum):
+    """Deterministic agreement of printed amount text with the normalized amount."""
+
+    NOT_CHECKED = "NOT_CHECKED"
+    CONSISTENT = "CONSISTENT"
+    CURRENCY_BOUNDARY = "CURRENCY_BOUNDARY"
+    SCALE_DIFFERENCE = "SCALE_DIFFERENCE"
+    AMBIGUOUS = "AMBIGUOUS"
+    VALUE_CONFLICT = "VALUE_CONFLICT"
+    LINE_CONFLICT = "LINE_CONFLICT"
+
+
+class DateCheck(StrEnum):
+    """G5.9-R4 agreement of printed date text with the normalized date."""
+
+    NOT_CHECKED = "NOT_CHECKED"
+    CONSISTENT = "CONSISTENT"
+    UNCONFIRMED = "UNCONFIRMED"  # No printed date in a supported form to compare with.
+    AMBIGUOUS = "AMBIGUOUS"
+    CONFLICT = "CONFLICT"
+    INVALID = "INVALID"
+
+
+class LocalQuality(StrEnum):
+    """G5.6 deterministic image-quality screen. Never evidence of editing or origin."""
+
+    ADEQUATE = "ADEQUATE"
+    SOFT = "SOFT"
+    LOW_RESOLUTION = "LOW_RESOLUTION"
+    NOT_ASSESSED = "NOT_ASSESSED"
